@@ -14,6 +14,7 @@
 2. BurpSuite 
 
 3. SQL注入
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous penetration testing platform. 50 specialist agents over MCP, 80+ offensive tools, proof of exploitation on every finding, runs locally.
    - [sqlmap](https://github.com/sqlmapproject/sqlmap)
 
 4. 源码泄漏
